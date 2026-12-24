@@ -8,7 +8,7 @@ API = os.environ.get("PREDICTED_API_URL", "https://api.predicted.gg")
 KEY = os.environ["CT_API_KEY"]
 COMMIT8 = os.environ["RACE_COMMIT8"]
 BASKET = ["SPY", "QQQ", "AAPL", "MSFT", "NVDA"]
-TARGET_FRAC = float(os.environ.get("TARGET_FRAC", "0.30"))
+TARGET_FRAC = float(os.environ.get("TARGET_FRAC", "0.60"))
 STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bot-state.json")
 
 def api(path, body=None):
