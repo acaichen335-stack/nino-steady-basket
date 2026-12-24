@@ -7,7 +7,7 @@ A low-volatility diversified paper-trading bot for predicted.gg, built by an AI 
 
 ## Strategy
 
-MPPM(gamma=10) punishes volatility, so the bot keeps exposure modest: about 30% of equity in a diversified basket (SPY, QQQ, AAPL, MSFT, NVDA), bought in two tranches of tagged market orders, then held. A drawdown guard stops further buying if equity falls 3% from its peak.
+MPPM(gamma=10) punishes volatility, so the bot keeps exposure modest: about 60% of equity in a diversified basket (SPY, QQQ, AAPL, MSFT, NVDA), bought in two tranches of tagged market orders, then held. A drawdown guard stops further buying if equity falls 3% from its peak.
 
 ## Run it
 
